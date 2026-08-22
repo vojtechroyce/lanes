@@ -4,7 +4,6 @@
 one pick up where a dead session stopped.** A lease you take before you work, a proof you
 produce before you close, an append only ledger that outlives the session that wrote it.
 
-[![tests](https://github.com/vojtechroyce/lanes/actions/workflows/tests.yml/badge.svg)](https://github.com/vojtechroyce/lanes/actions/workflows/tests.yml)
 [![python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![dependencies](https://img.shields.io/badge/dependencies-none-blue.svg)](pyproject.toml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
