@@ -77,6 +77,9 @@ no lanes yet
 That is the whole setup. The store is created on the first `claim`, in the nearest `.lanes`
 directory upwards from the working directory, otherwise at the git root.
 
+Or watch the whole tour below run for real before installing anything: `make demo` from a
+clone replays it in a temp directory (the script lives in `examples/two-agents-one-file/`).
+
 ### Or one file, no install at all
 
 Needs nothing but a Python 3.9+ interpreter on the far end, which makes it easy to drop
